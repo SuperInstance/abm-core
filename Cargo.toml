@@ -1,0 +1,12 @@
+[package]
+name = "abm-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Deterministic agent-based modeling with conservation audit and replay checksum"
+repository = "https://github.com/SuperInstance/abm-core"
+keywords = ["agent-based", "simulation", "deterministic", "sir", "conservation"]
+categories = ["science", "algorithms"]
+
+[dependencies]
